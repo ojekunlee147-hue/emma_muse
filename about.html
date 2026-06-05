@@ -1,0 +1,297 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About Me</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:#F5F8F3;
+      overflow-x:hidden;
+    }
+
+    .gradient-bg{
+      background:linear-gradient(to right,#0d2d1f,#1F4D36,#0d2d1f);
+    }
+
+    .hero-shadow{
+      box-shadow:0 30px 60px rgba(31,77,54,0.15);
+    }
+
+    .card-shadow{
+      box-shadow:0 15px 40px rgba(0,0,0,0.06);
+    }
+
+    .green-glow{
+      box-shadow:0 10px 30px rgba(31,77,54,0.25);
+    }
+
+    .floating{
+      animation:floatImage 4s ease-in-out infinite;
+    }
+
+    @keyframes floatImage{
+
+      0%{
+        transform:translateY(0px);
+      }
+
+      50%{
+        transform:translateY(-15px);
+      }
+
+      100%{
+        transform:translateY(0px);
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="gradient-bg text-white py-6 px-8">
+
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+
+      <h1 class="text-4xl font-bold leading-none">
+
+        Emmanuel <br>
+
+        <span class="text-[#B8D8BA]">
+          Ojekunle
+        </span>
+
+      </h1>
+
+      <div class="hidden md:flex gap-12 text-lg font-medium">
+
+        <a href="index.html" class="hover:text-[#B8D8BA] transition">
+          Home
+        </a>
+
+        <a href="about.html" class="text-[#B8D8BA] border-b-2 border-[#B8D8BA] pb-1">
+          About Me
+        </a>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="py-24 px-6">
+
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-20 items-center">
+
+      <!-- IMAGE SIDE -->
+      <div class="relative flex justify-center">
+
+        <!-- GREEN BACKGROUND SHAPE -->
+        <div class="absolute -bottom-8 -left-8 w-[300px] h-[300px] bg-[#6E9F76] rounded-[40px] opacity-70">
+        </div>
+
+        <!-- IMAGE -->
+        <img
+          src="profile.png"
+          alt="Emmanuel Ojekunle"
+
+          class="floating relative z-10
+          w-[420px]
+          h-[600px]
+          object-cover
+          rounded-[35px]
+          hero-shadow
+          hover:scale-105
+          hover:rotate-1
+          transition
+          duration-500
+          border-4
+          border-white/40"
+        >
+
+      </div>
+
+      <!-- TEXT SIDE -->
+      <div>
+
+        <!-- TAG -->
+        <div class="inline-block bg-[#DDEAD9] text-[#1F4D36] px-6 py-3 rounded-full font-semibold uppercase tracking-wider text-sm">
+
+          About Me
+
+        </div>
+
+        <!-- NAME -->
+        <h1 class="text-6xl md:text-7xl font-extrabold text-[#1F4D36] leading-tight mt-8">
+
+          Emmanuel <br>
+          Ojekunle
+
+        </h1>
+
+        <!-- TITLE -->
+        <h2 class="text-4xl leading-relaxed font-semibold text-[#6E9F76] mt-8">
+
+          Website Designer,
+          Content Writer &
+          Brand Promoter.
+
+        </h2>
+
+        <!-- LINE -->
+        <div class="w-24 h-1 bg-[#6E9F76] mt-8 rounded-full"></div>
+
+        <!-- DESCRIPTION -->
+        <p class="text-gray-700 text-xl leading-relaxed mt-10">
+
+          I create modern digital experiences that help businesses,
+          brands, and creators stand out online. From premium website
+          design to compelling content writing and strategic brand
+          promotion, I help clients build a strong online presence
+          with creativity and professionalism.
+
+        </p>
+
+        <!-- BUTTONS -->
+        <div class="flex flex-wrap gap-6 mt-12">
+
+          <button class="gradient-bg text-white px-10 py-5 rounded-2xl font-semibold green-glow hover:scale-105 transition duration-300">
+
+            Download CV
+
+          </button>
+
+          <button class="border-2 border-[#1F4D36] text-[#1F4D36] px-10 py-5 rounded-2xl font-semibold hover:bg-[#1F4D36] hover:text-white transition duration-300">
+
+            Contact Me
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SERVICES -->
+  <section class="pb-24 px-6">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center mb-20">
+
+        <p class="uppercase tracking-[4px] text-[#6E9F76] font-semibold">
+          What I Do
+        </p>
+
+        <h2 class="text-5xl font-bold text-[#1F4D36] mt-8">
+
+          Skills That Help Your Brand Grow
+
+        </h2>
+
+      </div>
+
+      <!-- CARDS -->
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- CARD -->
+        <div class="bg-white border border-[#D9E8D6] rounded-[30px] p-10 text-center card-shadow hover:-translate-y-3 transition duration-500">
+
+          <div class="w-24 h-24 bg-gradient-to-br from-[#1F4D36] to-[#6E9F76] rounded-full flex items-center justify-center mx-auto text-white text-5xl">
+
+            💻
+
+          </div>
+
+          <h3 class="text-3xl font-bold text-[#1F4D36] mt-8">
+
+            Website Design
+
+          </h3>
+
+          <p class="text-gray-700 text-lg leading-relaxed mt-8">
+
+            Modern responsive websites with premium UI and user experience.
+
+          </p>
+
+        </div>
+
+        <!-- CARD -->
+        <div class="bg-white border border-[#D9E8D6] rounded-[30px] p-10 text-center card-shadow hover:-translate-y-3 transition duration-500">
+
+          <div class="w-24 h-24 bg-gradient-to-br from-[#6E9F76] to-[#1F4D36] rounded-full flex items-center justify-center mx-auto text-white text-5xl">
+
+            ✍️
+
+          </div>
+
+          <h3 class="text-3xl font-bold text-[#1F4D36] mt-8">
+
+            Content Writing
+
+          </h3>
+
+          <p class="text-gray-700 text-lg leading-relaxed mt-8">
+
+            SEO-focused content that informs, connects and converts.
+
+          </p>
+
+        </div>
+
+        <!-- CARD -->
+        <div class="bg-white border border-[#D9E8D6] rounded-[30px] p-10 text-center card-shadow hover:-translate-y-3 transition duration-500">
+
+          <div class="w-24 h-24 bg-gradient-to-br from-[#1F4D36] to-[#6E9F76] rounded-full flex items-center justify-center mx-auto text-white text-5xl">
+
+            📣
+
+          </div>
+
+          <h3 class="text-3xl font-bold text-[#1F4D36] mt-8">
+
+            Brand Promotion
+
+          </h3>
+
+          <p class="text-gray-700 text-lg leading-relaxed mt-8">
+
+            Strategic digital promotion that increases brand visibility.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
+```
